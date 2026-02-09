@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITIL V4 - Service Desk y Gestión de Servicios</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <i class="fas fa-server"></i>
+                <span>ITIL<span class="logo-v4">V4</span></span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#home"><i class="fas fa-home"></i> Inicio</a></li>
+                <li><a href="#service-desk"><i class="fas fa-headset"></i> Service Desk</a></li>
+                <li><a href="#incident-problem"><i class="fas fa-exclamation-triangle"></i> Incidentes/Problemas</a></li>
+                <li><a href="#change-management"><i class="fas fa-exchange-alt"></i> Gestión de Cambios</a></li>
+                <li><a href="#capacity-management"><i class="fas fa-chart-line"></i> Capacidad/Disponibilidad</a></li>
+                <li><a href="#conclusions"><i class="fas fa-clipboard-check"></i> Conclusiones</a></li>
+                <li><a href="#bibliography"><i class="fas fa-book"></i> Bibliografía</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Home -->
+        <!-- Sección Home -->
+    <section id="home" class="section">
+        <div class="container">
+            <!-- Encabezado del año -->
+            <div class="year-header">
+                <p class="year-text">"Año de la Esperanza y el Fortalecimiento de la Democracia"</p>
+            </div>
+            
+            <!-- Contenedor principal centrado -->
+            <div class="centered-container">
+                <!-- Título principal -->
+                <div class="main-title">
+                    <h1 class="course-title">GESTIÓN DE SERVICIOS DE TI</h1>
+                </div>
+                
+                <!-- Información institucional centrada -->
+                <div class="centered-info">
+                    <div class="info-item">
+                        <h3 class="info-label">Facultad</h3>
+                        <p class="info-value">Ingeniería</p>
+                    </div>
+                    
+                    <div class="info-item">
+                        <h3 class="info-label">EAP</h3>
+                        <p class="info-value">Ingeniería de Sistemas e Informática</p>
+                    </div>
+                    
+                    <div class="info-item">
+                        <h3 class="info-label">Docente</h3>
+                        <p class="info-value">Mg. Ing. Suyo Rojas Jean Pablo</p>
+                    </div>
+                </div>
+                
+                <!-- Divider -->
+                <div class="divider-line"></div>
+                
+                <!-- Título del proyecto -->
+                <div class="project-header">
+                    <div class="itil-badge">
+                        <i class="fas fa-server"></i>
+                        <span>ITIL V4</span>
+                    </div>
+                    <h2 class="project-main-title">Service Desk y Prácticas de Gestión de Servicios</h2>
+                </div>
+                
+                <!-- Información del estudiante centrada -->
+                <div class="student-info-centered">
+                    <div class="student-title">
+                        <i class="fas fa-user-graduate"></i>
+                        <h3>Estudiante</h3>
+                    </div>
+                    
+                    <div class="student-details-centered">
+                        <div class="student-name-main">
+                            <h4>Saldivar Zamora Nahun Jose</h4>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Botón para comenzar -->
+                <div class="start-button-container">
+                    <a href="#service-desk" class="btn-start">
+                        <i class="fas fa-arrow-right"></i>
+                        Comenzar Exploración
+                    </a>
+                </div>
+            </div>
+
+            <!-- Botón para Genially -->
+            <div class="genially-container">
+                <a href="https://view.genially.com/64247746e433680019d1d82c/presentation-itil-4" target="_blank" class="btn-genially">
+                    <i class="fas fa-external-link-alt"></i>
+                    Ver ITIL 4 SOPORTE T.I
+                </a>
+                <p class="genially-description">Se adjunta un link de Genially que es una presentación interactiva sobre ITIL V4 y Service Desk creada por ANDREA DIAZ</p>
+            </div>
+        </div>
+    </section>
+            
+            <!-- Presentación individual (sin equipo) -->
+            <div class="individual-presentation">
+                <h2 class="section-title"><i class="fas fa-user"></i> Presentación Personal</h2>
+                <div class="presentation-content">
+                    <div class="presentation-text">
+                        <h3><i class="fas fa-graduation-cap"></i> Sobre mí</h3>
+                        <p>Estudiante de Ingeniería de Sistemas e Informática con interés en la gestión de servicios de TI y marcos de trabajo como ITIL. Este proyecto representa el trabajo individual realizado para la tercera unidad del curso de Gestión de Servicios de TI.</p>
+                        
+                        <h3><i class="fas fa-bullseye"></i> Objetivo del Proyecto</h3>
+                        <p>Este sitio web presenta de manera clara y didáctica los conceptos fundamentales de ITIL V4, específicamente el Service Desk y los tipos de gestión más relevantes para la entrega de servicios de TI de calidad. El objetivo es demostrar la comprensión de los conceptos clave mediante la creación de un recurso educativo accesible.</p>
+                        
+                        <h3><i class="fas fa-tasks"></i> Metodología</h3>
+                        <p>La investigación se basó en el libro "Fundamentos de ITIL versión 4", complementado con recursos académicos adicionales y mejores prácticas de la industria. Cada sección incluye un resumen descriptivo y un esquema gráfico para facilitar la comprensión y demostrar la aplicación práctica de los conceptos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Service Desk -->
+    <section id="service-desk" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-headset"></i> Service Desk en ITIL V4</h2>
+            
+            <div class="content-card">
+                <h3><i class="fas fa-file-alt"></i> Resumen Descriptivo</h3>
+                <div class="text-content">
+                    <p>El <strong>Service Desk</strong> es una práctica clave dentro del marco ITIL V4 que actúa como <strong>punto de contacto único</strong> entre los proveedores de servicios y los usuarios. Su objetivo principal es capturar, analizar y gestionar las solicitudes de servicio, incidentes y preguntas de los usuarios.</p>
+                    
+                    <p>Según ITIL V4, el Service Desk no es solo un centro de llamadas, sino una práctica integral que:</p>
+                    
+                    <div class="feature-grid">
+                        <div class="feature-item">
+                            <i class="fas fa-comments"></i>
+                            <h4>Punto de Contacto Único</h4>
+                            <p>Centraliza todas las comunicaciones entre usuarios y el departamento de TI</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-bug"></i>
+                            <h4>Gestión de Incidentes</h4>
+                            <p>Captura, registra y clasifica incidentes siguiendo procesos estandarizados</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-bullhorn"></i>
+                            <h4>Comunicación Proactiva</h4>
+                            <p>Informa a usuarios sobre interrupciones, cambios y actualizaciones de servicio</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-clipboard-check"></i>
+                            <h4>Gestión de Solicitudes</h4>
+                            <p>Procesa peticiones de servicio estándar y solicitudes de acceso</p>
+                        </div>
+                    </div>
+                    
+                    <h4>Roles clave en el Service Desk:</h4>
+                    <ul class="role-list">
+                        <li><strong>Agente de Service Desk</strong>: Primer punto de contacto, resolución inicial</li>
+                        <li><strong>Supervisor de Service Desk</strong>: Supervisión operativa, reportes</li>
+                        <li><strong>Gestor de Incidentes</strong>: Coordinación de incidentes complejos</li>
+                        <li><strong>Especialista en Comunicación</strong>: Comunicación con stakeholders</li>
+                    </ul>
+                    
+                    <h4>Métricas importantes:</h4>
+                    <div class="metrics-grid">
+                        <div class="metric">Tiempo medio de respuesta</div>
+                        <div class="metric">Tasa de resolución en primera línea</div>
+                        <div class="metric">Satisfacción del usuario (CSAT)</div>
+                        <div class="metric">Volumen de contactos por canal</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="content-card">
+                <h3><i class="fas fa-project-diagram"></i> Esquema Gráfico - Flujo del Service Desk</h3>
+                <div class="diagram-container">
+                    <div class="diagram">
+                        <!-- Diagrama simplificado con CSS/HTML -->
+                        <div class="diagram-step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Usuario Contacta</h4>
+                                <p>Por teléfono, email, portal o chat</p>
+                            </div>
+                            <div class="step-arrow">→</div>
+                        </div>
+                        
+                        <div class="diagram-step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Registro y Clasificación</h4>
+                                <p>Incidente o solicitud de servicio</p>
+                            </div>
+                            <div class="step-arrow">→</div>
+                        </div>
+                        
+                        <div class="diagram-step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Resolución Inicial</h4>
+                                <p>Base de conocimiento o habilidades del agente</p>
+                            </div>
+                            <div class="step-arrow">→</div>
+                        </div>
+                        
+                        <div class="diagram-step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h4>Escalamiento (si es necesario)</h4>
+                                <p>Grupos especializados o nivel 2/3</p>
+                            </div>
+                            <div class="step-arrow">→</div>
+                        </div>
+                        
+                        <div class="diagram-step">
+                            <div class="step-number">5</div>
+                            <div class="step-content">
+                                <h4>Solución y Cierre</h4>
+                                <p>Confirmación con usuario y documentación</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="diagram-legend">
+                        <div class="legend-item">
+                            <span class="legend-color" style="background-color: #3498db;"></span>
+                            <span>Proceso Principal</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color" style="background-color: #2ecc71;"></span>
+                            <span>Resolución Exitosa</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color" style="background-color: #e74c3c;"></span>
+                            <span>Escalamiento Requerido</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <p class="diagram-caption"><strong>Figura 1:</strong> Flujo simplificado del proceso de Service Desk según ITIL V4. Muestra el recorrido típico de una solicitud desde el contacto inicial hasta la resolución.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Incidentes y Problemas -->
+    <section id="incident-problem" class="section">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-exclamation-triangle"></i> Gestión de Incidentes y Problemas</h2>
+            
+            <div class="content-card">
+                <h3><i class="fas fa-file-alt"></i> Resumen Descriptivo</h3>
+                
+                <div class="management-tabs">
+                    <button class="tab-btn active" data-tab="incident-tab">Gestión de Incidentes</button>
+                    <button class="tab-btn" data-tab="problem-tab">Gestión de Problemas</button>
+                    <button class="tab-btn" data-tab="comparison-tab">Comparación</button>
+                </div>
+                
+                <div class="tab-content active" id="incident-tab">
+                    <h4><i class="fas fa-ambulance"></i> Gestión de Incidentes</h4>
+                    <p>La <strong>Gestión de Incidentes</strong> tiene como objetivo restaurar la operación normal del servicio lo más rápido posible, minimizando el impacto en las operaciones del negocio.</p>
+                    
+                    <p><strong>Definición:</strong> Un incidente es una interrupción no planificada o reducción en la calidad de un servicio de TI.</p>
+                    
+                    <h5>Proceso de Gestión de Incidentes:</h5>
+                    <ol class="process-list">
+                        <li><strong>Identificación:</strong> Detección y registro del incidente</li>
+                        <li><strong>Clasificación:</strong> Categorización por impacto y urgencia</li>
+                        <li><strong>Priorización:</strong> Asignación de nivel de prioridad (Crítico, Alto, Medio, Bajo)</li>
+                        <li><strong>Diagnóstico Inicial:</strong> Análisis preliminar y búsqueda en base de conocimiento</li>
+                        <li><strong>Escalamiento:</strong> Derivación a grupos especializados si es necesario</li>
+                        <li><strong>Investigación y Diagnóstico:</strong> Análisis detallado para encontrar solución</li>
+                        <li><strong>Resolución y Recuperación:</strong> Implementación de la solución</li>
+                        <li><strong>Cierre:</strong> Verificación con usuario y registro final</li>
+                    </ol>
+                    
+                    <div class="priority-levels">
+                        <h5>Niveles de Prioridad:</h5>
+                        <div class="priority-item critical">
+                            <span class="priority-label">Crítico</span>
+                            <span class="priority-desc">Impacta a toda la organización. Resolución inmediata.</span>
+                        </div>
+                        <div class="priority-item high">
+                            <span class="priority-label">Alto</span>
+                            <span class="priority-desc">Impacta a un departamento importante. Resolución en 4 horas.</span>
+                        </div>
+                        <div class="priority-item medium">
+                            <span class="priority-label">Medio</span>
+                            <span class="priority-desc">Impacta a un grupo pequeño. Resolución en 24 horas.</span>
+                        </div>
+                        <div class="priority-item low">
+                            <span class="priority-label">Bajo</span>
+                            <span class="priority-desc">Impacto mínimo. Resolución en 5 días.</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="problem-tab">
+                    <h4><i class="fas fa-search"></i> Gestión de Problemas</h4>
+                    <p>La <strong>Gestión de Problemas</strong> busca identificar la causa raíz de incidentes y prevenir su recurrencia.</p>
+                    
+                    <p><strong>Definición:</strong> Un problema es la causa desconocida de uno o más incidentes.</p>
+                    
+                    <h5>Proceso de Gestión de Problemas:</h5>
+                    <ol class="process-list">
+                        <li><strong>Identificación de Problemas:</strong> A partir de incidentes recurrentes o análisis proactivo</li>
+                        <li><strong>Registro:</strong> Documentación completa del problema</li>
+                        <li><strong>Clasificación:</strong> Similar a incidentes pero con enfoque en causa</li>
+                        <li><strong>Investigación y Diagnóstico:</strong> Análisis de causa raíz (5 porqués, diagrama de Ishikawa)</li>
+                        <li><strong>Creación de Registros de Errores Conocidos:</strong> Base de conocimiento con workarounds</li>
+                        <li><strong>Resolución:</strong> Desarrollo de solución permanente</li>
+                        <li><strong>Cierre:</strong> Verificación de efectividad de la solución</li>
+                    </ol>
+                    
+                    <h5>Técnicas de Análisis de Causa Raíz:</h5>
+                    <ul>
+                        <li><strong>5 Porqués:</strong> Preguntar "¿por qué?" repetidamente hasta llegar a la causa fundamental</li>
+                        <li><strong>Diagrama de Ishikawa (Espina de Pescado):</strong> Categorizar causas posibles (método, máquina, personas, materiales, medición, ambiente)</li>
+                        <li><strong>Análisis Pareto:</strong> Identificar el 20% de causas que generan el 80% de problemas</li>
+                        <li><strong>Análisis de Tendencias:</strong> Identificar patrones en incidentes a lo largo del tiempo</li>
+                    </ul>
+                </div>
+                
+                <div class="tab-content" id="comparison-tab">
+                    <h4><i class="fas fa-balance-scale"></i> Comparación: Incidentes vs Problemas</h4>
+                    
+                    <div class="comparison-table">
+                        <div class="comparison-header">
+                            <div class="comparison-cell">Aspecto</div>
+                            <div class="comparison-cell">Gestión de Incidentes</div>
+                            <div class="comparison-cell">Gestión de Problemas</div>
+                        </div>
+                        
+                        <div class="comparison-row">
+                            <div class="comparison-cell">Objetivo Principal</div>
+                            <div class="comparison-cell">Restaurar servicio rápidamente</div>
+                            <div class="comparison-cell">Encontrar causa raíz y prevenir recurrencia</div>
+                        </div>
+                        
+                        <div class="comparison-row">
+                            <div class="comparison-cell">Enfoque Temporal</div>
+                            <div class="comparison-cell">Corto plazo, reactivo</div>
+                            <div class="comparison-cell">Largo plazo, proactivo</div>
+                        </div>
+                        
+                        <div class="comparison-row">
+                            <div class="comparison-cell">Métrica Clave</div>
+                            <div class="comparison-cell">MTTR (Mean Time to Repair)</div>
+                            <div class="comparison-cell">Número de problemas resueltos permanentemente</div>
+                        </div>
+                        
+                        <div class="comparison-row">
+                            <div class="comparison-cell">Salida Principal</div>
+                            <div class="comparison-cell">Servicio restaurado, usuario satisfecho</div>
+                            <div class="comparison-cell">Causa raíz identificada, solución permanente</div>
+                        </div>
+                        
+                        <div class="comparison-row">
+                            <div class="comparison-cell">Relación</div>
+                            <div class="comparison-cell" colspan="2">Los incidentes recurrentes pueden indicar problemas subyacentes</div>
+                        </div>
+                    </div>
+                    
+                    <div class="relationship-flow">
+                        <h5>Flujo de Relación:</h5>
+                        <div class="flow-diagram">
+                            <div class="flow-step">Incidente Ocurre</div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-step">Gestión de Incidentes (Restaurar)</div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-step">¿Recurrente?</div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-step">Gestión de Problemas (Analizar causa)</div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-step">Solución Permanente</div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-step">Menos Incidentes Futuros</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="content-card">
+                <h3><i class="fas fa-project-diagram"></i> Esquema Gráfico - Proceso Integrado</h3>
+                <div class="integrated-diagram">
+                    <div class="diagram-title">Flujo Integrado: Incidentes → Problemas → Soluciones</div>
+                    
+                    <div class="process-column">
+                        <h4>Gestión de Incidentes</h4>
+                        <div class="process-step">1. Identificación</div>
+                        <div class="process-step">2. Registro</div>
+                        <div class="process-step">3. Clasificación</div>
+                        <div class="process-step">4. Diagnóstico</div>
+                        <div class="process-step">5. Resolución</div>
+                        <div class="process-step">6. Cierre</div>
+                    </div>
+                    
+                    <div class="connection-arrow">→</div>
+                    
+                    <div class="process-column">
+                        <h4>Gestión de Problemas</h4>
+                        <div class="process-step">1. Identificación (de incidentes recurrentes)</div>
+                        <div class="process-step">2. Investigación causa raíz</div>
+                        <div class="process-step">3. Workaround temporal</div>
+                        <div class="process-step">4. Solución permanente</div>
+                        <div class="process-step">5. Cierre problema</div>
+                    </div>
+                    
+                    <div class="connection-arrow">→</div>
+                    
+                    <div class="process-column">
+                        <h4>Resultados</h4>
+                        <div class="result-item">Servicio Restaurado</div>
+                        <div class="result-item">Causa Raíz Identificada</div>
+                        <div class="result-item">Base de Conocimiento Actualizada</div>
+                        <div class="result-item">Menos Incidentes Futuros</div>
+                    </div>
+                </div>
+                
+                <p class="diagram-caption"><strong>Figura 2:</strong> Proceso integrado de gestión de incidentes y problemas mostrando cómo se relacionan y se alimentan mutuamente en un ciclo de mejora continua.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Gestión de Cambios -->
+    <section id="change-management" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-exchange-alt"></i> Gestión de Cambios</h2>
+            
+            <div class="content-card">
+                <h3><i class="fas fa-file-alt"></i> Resumen Descriptivo</h3>
+                
+                <p>La <strong>Gestión de Cambios</strong> controla el ciclo de vida de todos los cambios, permitiendo implementaciones beneficiosas con mínima interrupción en los servicios. ITIL V4 enfatiza un enfoque más ágil y flexible para la gestión de cambios.</p>
+                
+                <h4>Tipos de Cambios:</h4>
+                <div class="change-types">
+                    <div class="change-type standard">
+                        <h5><i class="fas fa-check-circle"></i> Cambios Estándar</h5>
+                        <ul>
+                            <li>Pre-autorizados y de bajo riesgo</li>
+                            <li>Procedimientos predefinidos</li>
+                            <li>Ejemplos: Reset de contraseñas, acceso estándar</li>
+                            <li>Aprobación: Automática o por supervisor</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="change-type normal">
+                        <h5><i class="fas fa-clipboard-check"></i> Cambios Normales</h5>
+                        <ul>
+                            <li>Requieren aprobación formal por CAB</li>
+                            <li>Riesgo medio, impacto significativo</li>
+                            <li>Ejemplos: Actualizaciones de software, cambios de configuración</li>
+                            <li>Aprobación: Comité Asesor de Cambios (CAB)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="change-type emergency">
+                        <h5><i class="fas fa-exclamation-circle"></i> Cambios de Emergencia</h5>
+                        <ul>
+                            <li>Requieren proceso acelerado</li>
+                            <li>Para resolver incidentes críticos</li>
+                            <li>Ejemplos: Parche de seguridad urgente, recuperación de desastre</li>
+                            <li>Aprobación: CAB de Emergencia (ECAB)</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <h4>Proceso de Gestión de Cambios:</h4>
+                <div class="change-process">
+                    <div class="process-stage">
+                        <div class="stage-number">1</div>
+                        <div class="stage-content">
+                            <h5>Solicitud de Cambio</h5>
+                            <p>Inicio formal del proceso con documentación completa</p>
+                        </div>
+                    </div>
+                    
+                    <div class="process-connector">→</div>
+                    
+                    <div class="process-stage">
+                        <div class="stage-number">2</div>
+                        <div class="stage-content">
+                            <h5>Evaluación</h5>
+                            <p>Análisis de impacto, riesgo, costo y recursos necesarios</p>
+                        </div>
+                    </div>
+                    
+                    <div class="process-connector">→</div>
+                    
+                    <div class="process-stage">
+                        <div class="stage-number">3</div>
+                        <div class="stage-content">
+                            <h5>Decisión</h5>
+                            <p>Aprobación, rechazo o solicitud de más información por autoridad competente</p>
+                        </div>
+                    </div>
+                    
+                    <div class="process-connector">→</div>
+                    
+                    <div class="process-stage">
+                        <div class="stage-number">4</div>
+                        <div class="stage-content">
+                            <h5>Planificación</h5>
+                            <p>Desarrollo del plan detallado de implementación, rollback y comunicación</p>
+                        </div>
+                    </div>
+                    
+                    <div class="process-connector">→</div>
+                    
+                    <div class="process-stage">
+                        <div class="stage-number">5</div>
+                        <div class="stage-content">
+                            <h5>Implementación</h5>
+                            <p>Ejecución del cambio siguiendo el plan establecido</p>
+                        </div>
+                    </div>
+                    
+                    <div class="process-connector">→</div>
+                    
+                    <div class="process-stage">
+                        <div class="stage-number">6</div>
+                        <div class="stage-content">
+                            <h5>Revisión</h5>
+                            <p>Evaluación post-implementación para verificar éxito y aprender</p>
+                        </div>
+                    </div>
+                    
+                    <div class="process-connector">→</div>
+                    
+                    <div class="process-stage">
+                        <div class="stage-number">7</div>
+                        <div class="stage-content">
+                            <h5>Cierre</h5>
+                            <p>Documentación final, actualización de registros y base de conocimiento</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <h4>Comité Asesor de Cambios (CAB):</h4>
+                <p>Grupo multidisciplinario que evalúa cambios normales. Incluye representantes de:</p>
+                <ul class="cab-members">
+                    <li><strong>TI:</strong> Arquitectos, administradores de sistemas, seguridad</li>
+                    <li><strong>Negocio:</strong> Dueños de procesos afectados</li>
+                    <li><strong>Operaciones:</strong> Personal de operaciones día a día</li>
+                    <li><strong>Finanzas:</strong> Representantes para evaluar costos</li>
+                    <li><strong>Legal/Cumplimiento:</strong> Para cambios regulatorios</li>
+                </ul>
+            </div>
+            
+            <div class="content-card">
+                <h3><i class="fas fa-project-diagram"></i> Esquema Gráfico - Proceso de Cambios</h3>
+                <div class="change-diagram">
+                    <div class="diagram-node start">Solicitud de Cambio</div>
+                    <div class="diagram-arrow">↓</div>
+                    
+                    <div class="diagram-node evaluation">Evaluación Inicial<br/><small>Clasificación: Estándar/Normal/Emergencia</small></div>
+                    <div class="diagram-arrow">↓</div>
+                    
+                    <div class="decision-point">
+                        <div class="decision-question">¿Tipo de Cambio?</div>
+                        <div class="decision-branches">
+                            <div class="decision-branch">
+                                <div class="branch-label">Estándar</div>
+                                <div class="diagram-arrow">→</div>
+                                <div class="diagram-node small">Aprobación Automática</div>
+                            </div>
+                            <div class="decision-branch">
+                                <div class="branch-label">Normal</div>
+                                <div class="diagram-arrow">→</div>
+                                <div class="diagram-node small">Revisión CAB</div>
+                            </div>
+                            <div class="decision-branch">
+                                <div class="branch-label">Emergencia</div>
+                                <div class="diagram-arrow">→</div>
+                                <div class="diagram-node small">Revisión ECAB</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="diagram-arrow">↓</div>
+                    
+                    <div class="diagram-node">Planificación Detallada</div>
+                    <div class="diagram-arrow">↓</div>
+                    
+                    <div class="diagram-node">Implementación</div>
+                    <div class="diagram-arrow">↓</div>
+                    
+                    <div class="diagram-node">Revisión Post-Implementación</div>
+                    <div class="diagram-arrow">↓</div>
+                    
+                    <div class="diagram-node end">Cierre y Documentación</div>
+                </div>
+                
+                <p class="diagram-caption"><strong>Figura 3:</strong> Diagrama de flujo del proceso de gestión de cambios según ITIL V4, mostrando los diferentes caminos según el tipo de cambio.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Capacidad, Disponibilidad y Continuidad -->
+    <section id="capacity-management" class="section">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-chart-line"></i> Gestión de Capacidad, Disponibilidad y Continuidad</h2>
+            
+            <div class="content-card">
+                <h3><i class="fas fa-file-alt"></i> Resumen Descriptivo</h3>
+                
+                <div class="management-accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-btn">
+                            <i class="fas fa-expand-arrows-alt"></i> Gestión de la Capacidad
+                        </button>
+                        <div class="accordion-content">
+                            <p>Asegura que la capacidad de los servicios e infraestructura de TI pueda satisfacer la demanda actual y futura de manera rentable.</p>
+                            
+                            <h5>Actividades Principales:</h5>
+                            <ul>
+                                <li><strong>Monitoreo del desempeño actual:</strong> Uso de recursos, tiempos de respuesta</li>
+                                <li><strong>Pronóstico de demanda futura:</strong> Basado en tendencias y planes de negocio</li>
+                                <li><strong>Planificación de capacidad:</strong> Adquisición/optimización de recursos</li>
+                                <li><strong>Optimización de recursos:</strong> Mejorar utilización existente</li>
+                            </ul>
+                            
+                            <h5>Métricas Clave:</h5>
+                            <div class="metrics-display">
+                                <div class="metric-box">
+                                    <div class="metric-value">CPU</div>
+                                    <div class="metric-label">% Utilización</div>
+                                </div>
+                                <div class="metric-box">
+                                    <div class="metric-value">Memoria</div>
+                                    <div class="metric-label">% Utilización</div>
+                                </div>
+                                <div class="metric-box">
+                                    <div class="metric-value">Almacenamiento</div>
+                                    <div class="metric-label">Espacio Libre</div>
+                                </div>
+                                <div class="metric-box">
+                                    <div class="metric-value">Red</div>
+                                    <div class="metric-label">Ancho de Banda</div>
+                                </div>
+                                <div class="metric-box">
+                                    <div class="metric-value">Aplicaciones</div>
+                                    <div class="metric-label">Tiempo Respuesta</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <button class="accordion-btn">
+                            <i class="fas fa-check-circle"></i> Gestión de la Disponibilidad
+                        </button>
+                        <div class="accordion-content">
+                            <p>Garantiza que los servicios cumplan con los niveles de disponibilidad acordados con el negocio.</p>
+                            
+                            <h5>Componentes de la Disponibilidad:</h5>
+                            <ul>
+                                <li><strong>Confiabilidad:</strong> Capacidad de funcionar sin fallas por un período</li>
+                                <li><strong>Mantenibilidad:</strong> Facilidad y rapidez de reparación cuando falla</li>
+                                <li><strong>Resiliencia:</strong> Capacidad de resistir fallas sin interrupción</li>
+                                <li><strong>Seguridad:</strong> Protección contra amenazas que afecten disponibilidad</li>
+                            </ul>
+                            
+                            <h5>Cálculo de Disponibilidad:</h5>
+                            <div class="formula">
+                                Disponibilidad = (Tiempo total - Tiempo de inactividad) / Tiempo total × 100%
+                            </div>
+                            
+                            <h5>Niveles Comunes de Disponibilidad:</h5>
+                            <table class="availability-table">
+                                <tr>
+                                    <th>Nivel</th>
+                                    <th>Disponibilidad</th>
+                                    <th>Tiempo Inactividad/Año</th>
+                                    <th>Ejemplo</th>
+                                </tr>
+                                <tr>
+                                    <td>Básico</td>
+                                    <td>99%</td>
+                                    <td>3.65 días</td>
+                                    <td>Servicios internos</td>
+                                </tr>
+                                <tr>
+                                    <td>Estándar</td>
+                                    <td>99.9%</td>
+                                    <td>8.76 horas</td>
+                                    <td>Servicios de negocio</td>
+                                </tr>
+                                <tr>
+                                    <td>Alto</td>
+                                    <td>99.99%</td>
+                                    <td>52.6 minutos</td>
+                                    <td>E-commerce</td>
+                                </tr>
+                                <tr>
+                                    <td>Crítico</td>
+                                    <td>99.999%</td>
+                                    <td>5.26 minutos</td>
+                                    <td>Sistemas de transacciones financieras</td>
+                                </tr>
+                            </table>
+                            
+                            <h5>Métricas Relacionadas:</h5>
+                            <ul>
+                                <li><strong>MTBF (Mean Time Between Failures):</strong> Tiempo promedio entre fallas</li>
+                                <li><strong>MTTR (Mean Time To Repair):</strong> Tiempo promedio para reparar</li>
+                                <li><strong>MTBSI (Mean Time Between Service Incidents):</strong> Tiempo entre incidentes de servicio</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <button class="accordion-btn">
+                            <i class="fas fa-shield-alt"></i> Gestión de la Continuidad del Servicio
+                        </button>
+                        <div class="accordion-content">
+                            <p>Garantiza que los servicios de TI puedan recuperarse rápidamente después de una interrupción grave.</p>
+                            
+                            <h5>Proceso de Gestión de Continuidad:</h5>
+                            <ol>
+                                <li><strong>Análisis de Impacto en el Negocio:</strong> Identifica servicios críticos y tiempos máximos de recuperación</li>
+                                <li><strong>Evaluación de Riesgos:</strong> Identifica amenazas potenciales y vulnerabilidades</li>
+                                <li><strong>Desarrollo de Estrategias:</strong> Define enfoques de recuperación (activa/pasiva, caliente/tibia/fría)</li>
+                                <li><strong>Desarrollo e Implementación:</strong> Crea planes de continuidad y recuperación</li>
+                                <li><strong>Pruebas y Revisión:</strong> Valida y mejora los planes regularmente</li>
+                            </ol>
+                            
+                            <h5>Planes Clave:</h5>
+                            <div class="plan-types">
+                                <div class="plan-type">
+                                    <h6>Plan de Recuperación ante Desastres (DRP)</h6>
+                                    <p>Enfocado en recuperación técnica de infraestructura TI</p>
+                                </div>
+                                <div class="plan-type">
+                                    <h6>Plan de Continuidad del Negocio (BCP)</h6>
+                                    <p>Enfocado en mantener operaciones críticas del negocio</p>
+                                </div>
+                                <div class="plan-type">
+                                    <h6>Procedimientos de Recuperación</h6>
+                                    <p>Instrucciones específicas para recuperar sistemas individuales</p>
+                                </div>
+                            </div>
+                            
+                            <h5>Métricas de Continuidad:</h5>
+                            <ul>
+                                <li><strong>RTO (Recovery Time Objective):</strong> Tiempo máximo aceptable para recuperar servicio</li>
+                                <li><strong>RPO (Recovery Point Objective):</strong> Pérdida máxima de datos aceptable (punto de recuperación)</li>
+                                <li><strong>MAO (Maximum Allowable Outage):</strong> Tiempo máximo de interrupción que el negocio puede tolerar</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="interrelationship">
+                    <h4>Interrelación entre las Tres Gestiones</h4>
+                    <p>Estas tres áreas de gestión están íntimamente relacionadas:</p>
+                    <ul>
+                        <li>La <strong>Gestión de Capacidad</strong> asegura que haya recursos suficientes para mantener la disponibilidad</li>
+                        <li>La <strong>Gestión de Disponibilidad</strong> asegura que los servicios estén accesibles cuando se necesitan</li>
+                        <li>La <strong>Gestión de Continuidad</strong> asegura que los servicios críticos puedan recuperarse ante desastres</li>
+                        <li>Una capacidad insuficiente puede llevar a baja disponibilidad</li>
+                        <li>Una falla en disponibilidad puede requerir activar planes de continuidad</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="content-card">
+                <h3><i class="fas fa-project-diagram"></i> Esquema Gráfico - Relación Integrada</h3>
+                <div class="integrated-management-diagram">
+                    <div class="management-pillar">
+                        <div class="pillar-header capacity">Gestión de la Capacidad</div>
+                        <div class="pillar-content">
+                            <p>Monitoreo recursos</p>
+                            <p>Pronóstico demanda</p>
+                            <p>Planificación</p>
+                            <p>Optimización</p>
+                        </div>
+                        <div class="pillar-arrow">↓</div>
+                        <div class="pillar-outcome">Recursos Suficientes</div>
+                    </div>
+                    
+                    <div class="management-connector">→</div>
+                    
+                    <div class="management-pillar">
+                        <div class="pillar-header availability">Gestión de la Disponibilidad</div>
+                        <div class="pillar-content">
+                            <p>Confiabilidad</p>
+                            <p>Mantenibilidad</p>
+                            <p>Resiliencia</p>
+                            <p>Seguridad</p>
+                        </div>
+                        <div class="pillar-arrow">↓</div>
+                        <div class="pillar-outcome">Servicio Accesible</div>
+                    </div>
+                    
+                    <div class="management-connector">→</div>
+                    
+                    <div class="management-pillar">
+                        <div class="pillar-header continuity">Gestión de la Continuidad</div>
+                        <div class="pillar-content">
+                            <p>Análisis impacto</p>
+                            <p>Planes recuperación</p>
+                            <p>Pruebas DRP/BCP</p>
+                            <p>Respuesta emergencias</p>
+                        </div>
+                        <div class="pillar-arrow">↓</div>
+                        <div class="pillar-outcome">Servicio Recuperable</div>
+                    </div>
+                    
+                    <div class="cycle-arrow">
+                        <div class="arrow-text">Ciclo de Mejora Continua</div>
+                        <div class="arrow-symbol">↻</div>
+                    </div>
+                </div>
+                
+                <div class="metrics-summary">
+                    <h4>Resumen de Métricas Clave</h4>
+                    <div class="metrics-grid-three">
+                        <div class="metric-category">
+                            <h5>Capacidad</h5>
+                            <ul>
+                                <li>% Utilización recursos</li>
+                                <li>Tiempo respuesta</li>
+                                <li>Capacidad disponible vs requerida</li>
+                            </ul>
+                        </div>
+                        <div class="metric-category">
+                            <h5>Disponibilidad</h5>
+                            <ul>
+                                <li>% Uptime</li>
+                                <li>MTBF / MTTR</li>
+                                <li>SLA cumplimiento</li>
+                            </ul>
+                        </div>
+                        <div class="metric-category">
+                            <h5>Continuidad</h5>
+                            <ul>
+                                <li>RTO / RPO</li>
+                                <li>Tiempo recuperación real</li>
+                                <li>Frecuencia pruebas</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <p class="diagram-caption"><strong>Figura 4:</strong> Diagrama que muestra la interrelación entre la gestión de capacidad, disponibilidad y continuidad, formando un ciclo de mejora continua para los servicios de TI.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Conclusiones -->
+    <section id="conclusions" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-clipboard-check"></i> Conclusiones</h2>
+            
+            <div class="content-card">
+                <h3><i class="fas fa-lightbulb"></i> Síntesis de Aprendizajes Clave</h3>
+                
+                <div class="key-insights">
+                    <div class="insight-card">
+                        <div class="insight-icon">
+                            <i class="fas fa-link"></i>
+                        </div>
+                        <h4>Integración de Prácticas</h4>
+                        <p>ITIL V4 presenta un enfoque integrado donde el Service Desk actúa como punto central que conecta con todas las demás prácticas de gestión. La efectividad de un Service Desk depende en gran medida de cómo se integra con la gestión de incidentes, problemas, cambios y las prácticas de diseño de servicios.</p>
+                    </div>
+                    
+                    <div class="insight-card">
+                        <div class="insight-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h4>Valor para la Organización</h4>
+                        <p>La implementación efectiva de estas prácticas genera múltiples beneficios tangibles e intangibles que contribuyen directamente al éxito del negocio y a la optimización de recursos.</p>
+                    </div>
+                    
+                    <div class="insight-card">
+                        <div class="insight-icon">
+                            <i class="fas fa-sync-alt"></i>
+                        </div>
+                        <h4>Mejora Continua</h4>
+                        <p>ITIL V4 enfatiza la mejora continua como principio fundamental. Cada práctica debe ser regularmente evaluada, medida y mejorada basándose en datos reales y feedback de stakeholders.</p>
+                    </div>
+                </div>
+                
+                <h4>Beneficios de la Implementación</h4>
+                <div class="benefits-grid">
+                    <div class="benefit-item">
+                        <i class="fas fa-money-bill-wave"></i>
+                        <h5>Reducción de Costos</h5>
+                        <p>Menos tiempo de inactividad, mejor uso de recursos, optimización de procesos.</p>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fas fa-tachometer-alt"></i>
+                        <h5>Mejora en la Productividad</h5>
+                        <p>Menos interrupciones, procesos optimizados, automatización de tareas repetitivas.</p>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fas fa-smile"></i>
+                        <h5>Mayor Satisfacción del Usuario</h5>
+                        <p>Servicios más confiables, comunicación transparente, tiempos de respuesta mejorados.</p>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fas fa-clipboard-check"></i>
+                        <h5>Mejor Cumplimiento</h5>
+                        <p>Documentación estandarizada, controles apropiados, auditorías más fáciles.</p>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fas fa-chart-bar"></i>
+                        <h5>Decisiones Basadas en Datos</h5>
+                        <p>Métricas y reportes confiables, tendencias identificables, planificación informada.</p>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <h5>Mayor Resiliencia</h5>
+                        <p>Servicios más robustos, planes de contingencia, recuperación más rápida.</p>
+                    </div>
+                </div>
+                
+                <h4>Reflexiones Finales De Mi Persona: Nahun Jose Saldivar Zamora</h4>
+                <div class="reflections">
+                    <div class="reflection-item">
+                        <p>El estudio de ITIL V4 nos ha permitido comprender que la gestión de servicios de TI moderna requiere un enfoque holístico e integrado, donde cada práctica se interconecta con las demás para crear valor para el negocio.</p>
+                    </div>
+                    <div class="reflection-item">
+                        <p>La flexibilidad de ITIL V4 para adaptarse a diferentes contextos organizacionales y tecnológicos es una de sus mayores fortalezas, permitiendo implementaciones gradualistas y adaptadas a las necesidades específicas.</p>
+                    </div>
+                    <div class="reflection-item">
+                        <p>El énfasis en la creación de valor para el negocio, en lugar de solo en la gestión técnica, representa un cambio de paradigma importante que alinea mejor los departamentos de TI con los objetivos organizacionales.</p>
+                    </div>
+                </div>
+                
+                <h4>Recomendaciones para Implementación</h4>
+                <ol class="recommendations">
+                    <li><strong>Comenzar con procesos básicos:</strong> Implementar primero Service Desk y gestión de incidentes, luego evolucionar gradualmente hacia prácticas más avanzadas.</li>
+                    <li><strong>Involucrar a stakeholders:</strong> Incluir representantes de negocio desde el inicio para asegurar alineación con necesidades reales.</li>
+                    <li><strong>Medir y comunicar el valor:</strong> Establecer métricas claras y comunicar regularmente los beneficios obtenidos.</li>
+                    <li><strong>Adaptar las prácticas:</strong> No implementar ITIL de manera rígida, sino adaptarlo al contexto y cultura organizacional.</li>
+                    <li><strong>Invertir en capacitación:</strong> Asegurar que el personal entienda no solo el "cómo" sino el "por qué" de los procesos.</li>
+                    <li><strong>Seleccionar herramientas apropiadas:</strong> Herramientas ITSM que soporten los flujos de trabajo sin excesiva complejidad.</li>
+                </ol>
+                
+                <div class="final-thought">
+                    <h4>Conclusión Final</h4>
+                    <p>ITIL V4 representa una evolución significativa en el enfoque de gestión de servicios de TI, equilibrando las mejores prácticas establecidas con la flexibilidad necesaria para el entorno tecnológico actual. La implementación efectiva de las prácticas analizadas (Service Desk, gestión de incidentes y problemas, gestión de cambios, y gestión de capacidad, disponibilidad y continuidad) puede transformar la entrega de servicios de TI de una función operativa reactiva a un socio estratégico que impulsa el valor del negocio.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Bibliografía -->
+    <section id="bibliography" class="section">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-book"></i> Bibliografía</h2>
+            
+            <div class="content-card">
+                <h3><i class="fas fa-book-open"></i> Referencias y Recursos Consultados</h3>
+                
+                <div class="bibliography-categories">
+                    <div class="bib-category">
+                        <h4><i class="fas fa-book"></i> Libros y Publicaciones Formales</h4>
+                        <ul class="bib-list">
+                            <li>
+                                <strong>Axelos (2019).</strong> <em>ITIL Foundation: ITIL 4 Edition.</em> The Stationery Office Ltd.
+                                <div class="bib-details">
+                                    <span class="bib-chapter">Capítulos relevantes: 5 (Service Desk), 6 (Prácticas de gestión), 7 (Mejora continua)</span>
+                                </div>
+                            </li>
+                            <li>
+                                <strong>Bon, J. van (ed.) (2019).</strong> <em>ITIL 4: A Pocket Guide.</em> Van Haren Publishing.
+                                <div class="bib-details">
+                                    <span class="bib-chapter">Guía concisa de referencia rápida para conceptos ITIL 4</span>
+                                </div>
+                            </li>
+                            <li>
+                                <strong>Sánchez, R. (2020).</strong> <em>Gestión de Servicios TI basada en ITIL 4.</em> Editorial RA-MA.
+                                <div class="bib-details">
+                                    <span class="bib-chapter">Adaptación al contexto latinoamericano con casos prácticos</span>
+                                </div>
+                            </li>
+                            <li>
+                                <strong>ISO/IEC 20000-1:2018.</strong> <em>Information technology – Service management – Part 1: Service management system requirements.</em>
+                                <div class="bib-details">
+                                    <span class="bib-chapter">Estándar internacional para sistemas de gestión de servicios de TI</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bib-category">
+                        <h4><i class="fas fa-file-alt"></i> Artículos, White Papers y Recursos en Línea</h4>
+                        <ul class="bib-list">
+                            <li>
+                                <strong>Axelos (2020).</strong> <em>ITIL 4 and the Service Desk: Evolving to Meet Modern Demands.</em> White Paper.
+                                <div class="bib-details">
+                                    <span class="bib-link">Disponible en: www.axelos.com</span>
+                                </div>
+                            </li>
+                            <li>
+                                <strong>ITSM.tools (2021).</strong> <em>Best Practices for Incident Management in the Digital Age.</em>
+                                <div class="bib-details">
+                                    <span class="bib-link">Disponible en: www.itsm.tools</span>
+                                </div>
+                            </li>
+                            <li>
+                                <strong>Gartner (2022).</strong> <em>Market Guide for IT Service Management Tools.</em>
+                                <div class="bib-details">
+                                    <span class="bib-link">Para suscriptores Gartner</span>
+                                </div>
+                            </li>
+                            <li>
+                                <strong>Forrester Research (2021).</strong> <em>The Future of IT Service Management.</em> Research Report.
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bib-category">
+                        <h4><i class="fas fa-globe"></i> Recursos en Línea y Sitios Web Oficiales</h4>
+                        <ul class="bib-list">
+                            <li>
+                                <strong>Axelos Global Best Practice</strong>
+                                <div class="bib-details">
+                                    <span class="bib-link">https://www.axelos.com/best-practice-solutions/itil</span>
+                                    <span class="bib-desc">Sitio oficial de ITIL con recursos, certificaciones y actualizaciones</span>
+                                </div>
+                            </li>
+                            <li>
+                                <strong>ITIL 4 Foundation Syllabus</strong>
+                                <div class="bib-details">
+                                    <span class="bib-link">https://www.axelos.com/certifications/itil-service-management/itil-4-foundation</span>
+                                    <span class="bib-desc">Syllabus oficial para certificación Foundation</span>
+                                </div>
+                            </li>
+                            <li>
+                                <strong>IT Service Management Forum (itSMF)</strong>
+                                <div class="bib-details">
+                                    <span class="bib-link">https://www.itsmf.org/</span>
+                                    <span class="bib-desc">Comunidad global de profesionales ITSM</span>
+                                </div>
+                            </li>
+                            <li>
+                                <strong>Service Desk Institute (SDI)</strong>
+                                <div class="bib-details">
+                                    <span class="bib-link">https://www.servicedeskinstitute.com/</span>
+                                    <span class="bib-desc">Recursos especializados en Service Desk</span>
+                                </div>
+                            </li>
+                            <li>
+                                <strong>Material Interactivo en Genially</strong>
+                                <div class="bib-details">
+                                    <span class="bib-link">https://bit.ly/4rvQSn0/</span>
+                                    <span class="bib-desc">Diaz, A. (2023, 29 de marzo). ITIL 4. Soporte T.I [Presentación interactiva en Genially]. Genially.</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bib-category">
+                        <h4><i class="fas fa-graduation-cap"></i> Materiales del Curso y Recursos Académicos</h4>
+                        <ul class="bib-list">
+                            <li>
+                                <strong>Libro de texto del curso:</strong> <em>Fundamentos de ITIL versión 4</em>
+                                <div class="bib-details">
+                                    <span class="bib-desc">Libro base utilizado en la asignatura</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="citation-example">
+                    <h4><i class="fas fa-quote-right"></i> Cita</h4>
+                    <div class="citation-box">
+                        <p>Según Axelos (2019), "el Service Desk es el punto de contacto único entre el proveedor de servicios y los usuarios. Un Service Desk eficaz maneja incidentes y solicitudes de servicio, y también maneja la comunicación con los usuarios" (p. 45).</p>
+                    </div>
+                </div>
+                
+                <div class="additional-resources">
+                    <h4><i class="fas fa-external-link-alt"></i> Recursos Adicionales Recomendados</h4>
+                    <ul>
+                        <li><strong>Podcasts:</strong> "ITSM Weekly", "The ITSM Guy"</li>
+                        <li><strong>Blogs:</strong> ITSM.tools, Joe the IT Guy, SysAid Blog</li>
+                        <li><strong>Comunidades:</strong> Reddit r/ITSM, LinkedIn ITSM Groups</li>
+                        <li><strong>Webinars:</strong> Axelos webinars, ServiceNow webinars, BMC webinars</li>
+                        <li><strong>Certificaciones:</strong> ITIL 4 Foundation, ITIL 4 Managing Professional</li>
+                    </ul>
+                </div>
+                
+                <div class="last-updated">
+                    <p><i class="fas fa-clock"></i> <strong>Última actualización:</strong> Febrero 2026</p>
+                    <p><i class="fas fa-info-circle"></i> <strong>Nota:</strong> Este sitio web fue desarrollado con fines educativos para el curso de Fundamentos de ITIL versión 4 y Service Desk. Todo el contenido está basado en las fuentes citadas anteriormente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <i class="fas fa-server"></i>
+                        <span>ITIL<span class="logo-v4">V4</span></span>
+                    </div>
+                    <p class="footer-description">Sitio educativo sobre ITIL V4 y prácticas de gestión de servicios de TI</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Inicio</a></li>
+                        <li><a href="#service-desk">Service Desk</a></li>
+                        <li><a href="#incident-problem">Incidentes/Problemas</a></li>
+                        <li><a href="#change-management">Gestión de Cambios</a></li>
+                        <li><a href="#capacity-management">Capacidad/Disponibilidad</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Información del Proyecto</h4>
+                    <p><i class="fas fa-users"></i> Grupo de Estudio ITIL V4</p>
+                    <p><i class="fas fa-book"></i> Curso: Fundamentos de ITIL versión 4</p>
+                    <p><i class="fas fa-calendar-alt"></i> Mayo 2024</p>
+                    <p><i class="fas fa-graduation-cap"></i> Proyecto de evaluación</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Grupo de Estudio ITIL V4. Todos los derechos reservados. Este sitio es con fines educativos.</p>
+                <div class="footer-social">
+                    <span>Síguenos:</span>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón para ir arriba -->
+    <button id="back-to-top" aria-label="Volver arriba">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
